@@ -1,21 +1,25 @@
 # Bell
 
-Intégration Bell / Rogers / Vidéotron (routeurs) pour Gladys Assistant.
+Surveillance locale des routeurs Bell, Rogers et Vidéotron (Hitron CODA).
 
 ## Installation
 
-1. Dans Gladys, ouvrez **Intégrations**, puis le store des intégrations externes.
-2. Cherchez **Bell** et cliquez sur **Installer**.
-3. Attendez que le conteneur démarre : l'intégration apparaît dans la liste.
+Ouvrez **Intégrations**, puis le store des intégrations externes, cherchez **Bell** et cliquez sur **Installer**.
 
 ## Configuration
 
-Ouvrez l'onglet **Configuration** de l'intégration et remplissez les champs demandés. Chaque champ est expliqué directement à l'écran. Enregistrez : l'intégration se connecte et affiche son état.
+Renseignez l'adresse du routeur (souvent `192.168.0.1`), l'utilisateur administrateur (souvent `cusadmin`) et le mot de passe, puis cliquez sur **Tester la connexion**. Tout reste sur votre réseau local ; le mot de passe n'est jamais journalisé. Disponible au Canada uniquement.
 
-## Utilisation
+## Appareils
 
-Les appareils trouvés par l'intégration apparaissent dans Gladys. Vous pouvez les ajouter à vos tableaux de bord et les utiliser dans vos scènes.
+L'appareil **Routeur** indique si le routeur est joignable et combien d'appareils sont connectés. Il est actualisé à l'intervalle choisi (une minute minimum).
+
+## Scènes et tableaux de bord
+
+- Déclencheurs **Appareil connecté** et **Appareil déconnecté** (filtre par adresse MAC ; variables `name`, `mac`, `ip`). Rien n'est émis à la première lecture après le démarrage.
+- Action **Actualiser les appareils connectés** : lit le routeur tout de suite ; sorties `online` et `connected_count` ; n'émet aucun déclencheur.
+- Widget **État du routeur** : état, nombre d'appareils, liste des appareils connectés et bouton d'actualisation.
 
 ## Aide
 
-Une question ou un problème ? Posez-la sur le [forum de la communauté Gladys](https://community.gladysassistant.com) ou ouvrez une issue sur le [dépôt GitHub](https://github.com/gboulvin/gladys-bell-rogers-videotron-routeurs/issues).
+Si le test échoue, vérifiez l'adresse, les identifiants et que Gladys joint le routeur. Protocole des modems Hitron CODA ; les autres modèles ne sont pas pris en charge.

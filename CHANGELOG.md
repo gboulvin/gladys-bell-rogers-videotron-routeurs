@@ -12,6 +12,11 @@ the notes of the version's GitHub Release.
 
 ### Added
 
-- First version of the Bell integration, created from the Gladys JavaScript template.
+- First version of the Bell integration, for the Hitron CODA routers supplied by Bell, Rogers and Vidéotron (Canada, local access): a Router device (reachability, number of connected devices), the `device_connected` and `device_disconnected` scene triggers, the `refresh_devices` scene action, the `router_status` dashboard widget and a "Test the connection" button.
+- Descriptions and texts in English, French, German and Spanish.
+
+### Removed
+
+- The demo devices, weather provider and example scene entries of the template.
 
 [Unreleased]: https://github.com/gboulvin/gladys-bell-rogers-videotron-routeurs/commits/main

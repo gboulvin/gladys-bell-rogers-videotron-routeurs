@@ -1,8 +1,6 @@
 # Bell
 
-Routeurs des FAI canadiens
-
-_Intégration Bell / Rogers / Vidéotron (routeurs) pour Gladys Assistant._
+Local monitoring of Bell, Rogers and Vidéotron routers (Hitron CODA) for Gladys Assistant: connected devices, presence triggers and a dashboard widget. Canada only.
 
 An external integration for [Gladys Assistant](https://gladysassistant.com), built with the official SDK [`@gladysassistant/integration-sdk`](https://github.com/GladysAssistant/integration-sdk-js) (`^0.16.1`), from the [official JavaScript template](https://github.com/GladysAssistant/integration-template-js).
 
