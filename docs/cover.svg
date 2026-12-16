@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" width="800" height="534">
+  <rect width="800" height="534" fill="#0b3d91"/>
+  <rect y="400" width="800" height="134" fill="#082c6b"/>
+  <g fill="none" stroke="#ffffff" stroke-width="14" stroke-linecap="round">
+    <path d="M250 190 A190 190 0 0 1 550 190" opacity="0.45"/>
+    <path d="M290 235 A130 130 0 0 1 510 235" opacity="0.7"/>
+    <path d="M330 280 A70 70 0 0 1 470 280"/>
+  </g>
+  <circle cx="400" cy="318" r="16" fill="#ffffff"/>
+  <rect x="230" y="345" width="340" height="62" rx="14" fill="#ffffff"/>
+  <circle cx="270" cy="376" r="8" fill="#1fa2ff"/>
+  <circle cx="300" cy="376" r="8" fill="#31c48d"/>
+  <circle cx="330" cy="376" r="8" fill="#f5a524"/>
+  <text x="400" y="480" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Bell</text>
+  <text x="400" y="514" text-anchor="middle" font-family="DejaVu Sans, Arial, sans-serif" font-size="22" fill="#cfe0ff">Bell · Rogers · Vidéotron</text>
+</svg>

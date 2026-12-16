@@ -1,21 +1,25 @@
 # Bell
 
-Integración de Bell / Rogers / Vidéotron (routeurs) para Gladys Assistant.
+Supervisión local de routers Bell, Rogers y Vidéotron (Hitron CODA).
 
 ## Instalación
 
-1. En Gladys, abra **Integraciones** y luego la tienda de integraciones externas.
-2. Busque **Bell** y haga clic en **Instalar**.
-3. Espere a que el contenedor arranque: la integración aparece en la lista.
+Abra **Integraciones**, luego la tienda de integraciones externas, busque **Bell** y haga clic en **Instalar**.
 
 ## Configuración
 
-Abra la pestaña **Configuración** de la integración y rellene los campos solicitados. Cada campo se explica directamente en la pantalla. Guarde: la integración se conecta y muestra su estado.
+Indique la dirección del router (normalmente `192.168.0.1`), el usuario administrador (a menudo `cusadmin`) y la contraseña, y haga clic en **Probar la conexión**. Todo permanece en su red local; la contraseña nunca se registra. Solo disponible en Canadá.
 
-## Uso
+## Dispositivos
 
-Los dispositivos encontrados por la integración aparecen en Gladys. Puede añadirlos a sus paneles y usarlos en sus escenas.
+El dispositivo **Router** indica si el router es accesible y cuántos dispositivos están conectados. Se actualiza en el intervalo elegido (mínimo un minuto).
+
+## Escenas y paneles
+
+- Disparadores **Dispositivo conectado** y **Dispositivo desconectado** (filtro por dirección MAC; variables `name`, `mac`, `ip`). No se dispara nada en la primera lectura tras el inicio.
+- Acción **Actualizar dispositivos conectados**: lee el router ahora; salidas `online` y `connected_count`; no dispara ningún disparador.
+- Widget **Estado del router**: estado, número de dispositivos, lista de dispositivos conectados y botón de actualización.
 
 ## Ayuda
 
-¿Una pregunta o un problema? Pregunte en el [foro de la comunidad Gladys](https://community.gladysassistant.com) o abra un issue en el [repositorio de GitHub](https://github.com/gboulvin/gladys-bell-rogers-videotron-routeurs/issues).
+Si la prueba falla, compruebe la dirección, las credenciales y que Gladys alcance el router. Protocolo de módems Hitron CODA; otros modelos no son compatibles.
