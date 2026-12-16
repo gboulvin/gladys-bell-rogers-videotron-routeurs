@@ -10,6 +10,8 @@ the notes of the version's GitHub Release.
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-16
+
 ### Added
 
 - First version of the Bell integration, for the Hitron CODA routers supplied by Bell, Rogers and Vidéotron (Canada, local access): a Router device (reachability, number of connected devices), the `device_connected` and `device_disconnected` scene triggers, the `refresh_devices` scene action, the `router_status` dashboard widget and a "Test the connection" button.
@@ -19,4 +21,5 @@ the notes of the version's GitHub Release.
 
 - The demo devices, weather provider and example scene entries of the template.
 
-[Unreleased]: https://github.com/gboulvin/gladys-bell-rogers-videotron-routeurs/commits/main
+[Unreleased]: https://github.com/gboulvin/gladys-bell-rogers-videotron-routeurs/compare/v1.1.0...HEAD
+[1.1.0]: https://github.com/gboulvin/gladys-bell-rogers-videotron-routeurs/releases/tag/v1.1.0
